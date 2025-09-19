@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+font-family: Georgia, 'Times New Roman', Times, serif;
+ color: #7b9844 ;
+text-shadow: rgba(0,0,0,0.6);
+/*text-shadow: sombreamento no texto*/
+  scroll-behavior: smooth;
+  background-image: url(fundoong.png);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.background{
+background: #7b9844;
+background-size: 100%;
+height: 50px;
+margin-bottom: 15px;
+background-attachment: fixed;
+}
+
+header {
+  padding: 2rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #e9f9cb;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+}
+
+nav a:hover {
+/*hover muda algo quando passa
+    o cursor do mouse encima*/
+  text-decoration: underline;
+}
+
+.logo img{
+
+
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+
+
+
+.secao {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+
+.sobre {
+  margin: 0;
+font-family: Georgia, 'Times New Roman', Times, serif;
+ color: #ffffff ;
+font-size:x-large;
+position: center;
+  scroll-behavior: smooth;
+}
+
+.servicos {
+  margin: 0;
+font-family: Georgia, 'Times New Roman', Times, serif;
+ color: #ffffff ;
+font-size: x-large;
+letter-spacing: 1,5px;
+}
+
+
+.portfolio {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+ color: #ffffff ;
+font-size: x-large;
+letter-spacing: 1,5px;
+
+ 
+}
+
+.contato {
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ color: #ffffff ;
+font-size: medium;
+letter-spacing: 1,5px;
+
+}
+
+footer {
+   background-color: #7b9844;
+  text-align: center;
+  padding: 1rem;
+}
+
